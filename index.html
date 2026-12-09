@@ -89,7 +89,7 @@ a.inline{color:#7cf9ff}
   <h1>万维局浏览器</h1>
   <p>装在手机里的安卓浏览器 · 打开网页、翻译、下载、看文件，随手就能用</p>
   <div class="badges">
-    <span class="badge">官方下载 · v1.00 · 内嵌版 + 独立直链</span>
+    <span class="badge">官方下载 · 浏览器 1.00 / 桌面版 1.1.0 / 电话守卫 2.74.0</span>
     <span class="badge">Android 4.1+（minSdk 16）</span>
     <span class="badge">V1+V2+V3 签名，覆盖安装不换证书</span>
     <span class="badge">无需注册登录</span>
@@ -101,9 +101,9 @@ a.inline{color:#7cf9ff}
     <h3 style="margin-top:0">🔄 版本检查</h3>
     <div class="grid">
       <div class="item"><b>你的版本</b><span id="yourVer">未检测到（从 App 内「检查版本更新」进入即可自动填入）</span></div>
-      <div class="item"><b>当前版本</b><span class="yes">v1.00 · 2026-12-09 00:13:23.332620</span></div>
+      <div class="item"><b>当前版本</b><span class="yes" id="curVer">按 App 类型显示（浏览器 1.00 / 电话守卫 2.74.0 / 桌面版 1.1.0）</span></div>
     </div>
-    <p class="sub" id="verTip">两个版本一致说明已是最新版；不一致请点下方「直接下载」更新到 v1.00。</p>
+    <p class="sub" id="verTip">两个版本一致说明已是最新版；不一致请点下方对应版本下载更新。</p>
   </div>
 
   <div class="gate" id="envGate">
@@ -136,22 +136,43 @@ a.inline{color:#7cf9ff}
   </div>
 
 <!-- APK_DL_BEGIN -->
-  <h2>↓ 最新版下载（浏览器 v1.00 / 电话守卫 v2.74.0）</h2>
+  <h2>↓ 最新版下载</h2>
+
   <div class="card hero">
+    <h3 style="margin-top:0">📱 手机端（Android）</h3>
     <div class="btns">
-      <a class="btn primary" href="./WanWeiJuBrowser-v1.00.apk" download="万维局浏览器-v1.00.apk">↓ 直接下载 万维局浏览器.apk v1.00</a>
-      <a class="btn" href="./PhoneGuard-v2.74.0.apk" download="电话守卫-v2.74.0.apk">↓ 直接下载 电话守卫.apk v2.74.0</a>
-      <a class="btn" href="./PhoneGuard-src.zip" download="电话守卫_源码.zip">↓ 电话守卫完整源码包（含官网地址）</a>
-      <a class="btn" href="./WanWeiJuBrowser-Desktop-Linux.deb">💻 Linux 桌面版 .deb（Ubuntu/Debian）</a>
-      <a class="btn" href="./WanWeiJuBrowser-Desktop-Setup-v1.0.0.exe">🪟 Windows 安装版 .exe</a>
-      <a class="btn" href="./WanWeiJuBrowser-Desktop-Portable-v1.0.0.exe">🪟 Windows 便携版 .exe（免安装）</a>
+      <a class="btn primary" href="./WanWeiJuBrowser-v1.00.apk" download="万维局浏览器-v1.00.apk">↓ 万维局浏览器 v1.00.apk</a>
+      <a class="btn" href="./PhoneGuard-v2.74.0.apk" download="电话守卫-v2.74.0.apk">↓ 电话守卫 v2.74.0.apk</a>
+      <a class="btn" href="./PhoneGuard-src.zip" download="电话守卫_源码.zip">↓ 电话守卫源码包</a>
     </div>
-    <p class="sub"><b>↓ 直接下载 万维局浏览器.apk v1.00</b> · APK 约 12.9 MB · SHA-256 <code>713565c7276b58c4021a0e608fc2a72592338379f0188f0dc7d2c5e19a3c061f</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/WanWeiJuBrowser-v1.00.apk</code></p>
-    <p class="sub"><b>↓ 直接下载 电话守卫.apk v2.74.0</b> · APK 约 11.1 MB · SHA-256 <code>364a82322320aafa36986e851e9319f023c9f6e9bc8a1c09796ad5ea69a39214</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/PhoneGuard-v2.74.0.apk</code></p>
-    <p class="sub"><b>↓ 电话守卫完整源码包（含官网地址）</b> · 3,461,947 B · SHA-256 <code>e293123a152f1483f24ead483f9c602d6e45678117f46c8d6e9e4999c8b23149</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/PhoneGuard-src.zip</code></p>
-    <p class="sub"><b>💻 Linux 桌面版 .deb（Ubuntu / Debian x64）</b> · 75,261,356 B · SHA-256 <code>7ed712fbd31860db8143caa79a2f61c05b3ff5015c822c488c7647a688aceeaf</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/WanWeiJuBrowser-Desktop-Linux.deb</code><br>安装：<code>sudo dpkg -i WanWeiJuBrowser-Desktop-Linux.deb</code> · 备用：<a class="inline" href="https://github.com/123gly123/wwk-browser-app/releases/download/v0.147-20261208/WanWeiJuBrowser-Desktop-Linux-v1.0.0.deb">GitHub Release 直链</a> · 装好后命令行敲 <code>wanweiju-browser-desktop</code>，或在应用菜单搜「万维局浏览器」。这是用 Electron 重写的桌面版，聚焦上网/下载/检查更新，不是把安卓 APK 转格式。</p>
-    <p class="sub"><b>🪟 Windows 安装版（x64）</b> · 81,766,152 B · SHA-256 <code>9cdce9bb0270259e68d06e8a0f52373b959517ad8954cd0194f85af0e420103b</code> · 双击安装，可建桌面/开始菜单快捷方式 · <a class="inline" href="https://github.com/123gly123/wwk-browser-app/releases/download/v0.147-20261208/WanWeiJuBrowser-Desktop-Setup-v1.0.0.exe">GitHub Release 备用</a> · 直链 <code>https://123gly123.github.io/wwk-browser-website/WanWeiJuBrowser-Desktop-Setup-v1.0.0.exe</code></p>
-    <p class="sub"><b>🪟 Windows 便携版（x64）</b> · 81,529,796 B · SHA-256 <code>caa26dafeea9779013ee2125a1e4978ce3514a9133b1cc9e8fe8666ee5391b91</code> · 免安装，双击即用 · <a class="inline" href="https://github.com/123gly123/wwk-browser-app/releases/download/v0.147-20261208/WanWeiJuBrowser-Desktop-Portable-v1.0.0.exe">GitHub Release 备用</a> · 直链 <code>https://123gly123.github.io/wwk-browser-website/WanWeiJuBrowser-Desktop-Portable-v1.0.0.exe</code></p>
+    <p class="sub">浏览器 13,208,491 B · SHA-256 <code>713565c7276b58c4021a0e608fc2a72592338379f0188f0dc7d2c5e19a3c061f</code></p>
+    <p class="sub">电话守卫 11,655,322 B · SHA-256 <code>364a82322320aafa36986e851e9319f023c9f6e9bc8a1c09796ad5ea69a39214</code></p>
+  </div>
+
+  <div class="card hero">
+    <h3 style="margin-top:0">💻🪟 万维局浏览器 · 桌面版 v1.1.0（新增双页面 / 三页面分屏）</h3>
+    <p class="sub">右上角 ⚙ → 双页面 / 三页面打开（最多 3 格）；每格独立搜索框，可同时浏览不同网址；地址栏跟随当前窗格。</p>
+    <div class="btns">
+      <a class="btn primary" href="./WanWeiJuBrowser-Desktop-Linux-v1.1.0.deb">💻 Linux .deb</a>
+      <a class="btn" href="./WanWeiJuBrowser-Desktop-Setup-v1.1.0.exe">🪟 Windows 安装版</a>
+      <a class="btn" href="./WanWeiJuBrowser-Desktop-Portable-v1.1.0.exe">🪟 Windows 便携版</a>
+    </div>
+    <p class="sub">Linux：75286696 B · <code>sudo dpkg -i</code> · SHA-256 <code>0046dc61054098b0da35890b98187e1b06f0cfd79c6ca06727da3698e00da0b5</code></p>
+    <p class="sub">Windows 安装版：81768256 B · SHA-256 <code>792ef264a4102d3b32fe99c3a64b527c0cc03c79621d4d1bf06de47471af0e33</code></p>
+    <p class="sub">Windows 便携版：81531905 B · SHA-256 <code>5b72fc99244aabcf52ff110ee5886f9dca34678b21020b5f6f97061aad8cacbf</code></p>
+  </div>
+
+  <div class="card hero">
+    <h3 style="margin-top:0">🛠 Nova IDE · 写代码工具 桌面版 v1.1.0</h3>
+    <p class="sub">浏览器内置写代码工具的桌面版：Java / C++ / Kotlin 离线编辑 + 安卓 APK 打包，可打开 / 保存本地文件。</p>
+    <div class="btns">
+      <a class="btn primary" href="./NovaIDE-Desktop-Linux-v1.1.0.deb">💻 Linux .deb</a>
+      <a class="btn" href="./NovaIDE-Desktop-Setup-v1.1.0.exe">🪟 Windows 安装版</a>
+      <a class="btn" href="./NovaIDE-Desktop-Portable-v1.1.0.exe">🪟 Windows 便携版</a>
+    </div>
+    <p class="sub">Linux：76112988 B · SHA-256 <code>2902621e48f4551909a246f0226e4e4956aed1d17ab452333064035463ae59eb</code></p>
+    <p class="sub">Windows 安装版：82727324 B · SHA-256 <code>241df196a193282c9ba43a3e77d3470c35c3cc0e62c146b113c940fad1d9e392</code></p>
+    <p class="sub">Windows 便携版：82491015 B · SHA-256 <code>a929e2edf7ab55a3028f6375f7e0dffe7e75097b1588d257931c3893f638b98c</code></p>
   </div>
 <!-- APK_DL_END -->
 
@@ -465,17 +486,22 @@ a.inline{color:#7cf9ff}
       var q=new URLSearchParams(location.search);
       if(q.get('check')==='1'){
         var v=q.get('v')||'', app=q.get('app')||'';
-        var yv=$('yourVer'), tip=$('verTip');
+        var yv=$('yourVer'), tip=$('verTip'), cv=$('curVer');
+        // 1.1.0 修复：三类 App 各自的当前版本；判断一律用 latest，不再硬编码 1.00
+        var META={guard:{n:'电话守卫',l:'2.74.0'},desktop:{n:'万维局浏览器桌面版',l:'1.1.0'},browser:{n:'万维局浏览器',l:'1.00'}};
+        var m=META[app]||META.browser;
+        if(cv) cv.textContent='v'+m.l+'（'+m.n+'）';
         if(yv){
           if(v){
-            var appName=app==='guard'?'电话守卫':'万维局浏览器';
-            var latest=(app==='guard'?'2.74.0':'1.00'); yv.textContent=appName+' v'+v+(v===latest?'（已是最新版）':'（低于当前版本）');
-            yv.style.color=(v==='1.00')?'#7ee2a8':'#f3c9a0';
-            if(tip) tip.textContent = (v==='1.00')
-              ? '✅ 你已是最新版 '+latest+'，无需更新。'
-              : '你的版本 v'+v+' 低于当前 '+latest+'，请点下方「直接下载」更新。';
+            var isLatest=(v===m.l);
+            yv.textContent=m.n+' v'+v+(isLatest?'（已是最新版）':'（非最新版）');
+            yv.style.color=isLatest?'#7ee2a8':'#f3c9a0';
+            if(tip) tip.textContent = isLatest
+              ? '✅ 你已是最新版 '+m.l+'，无需更新。'
+              : '你的版本 v'+v+'，当前最新 '+m.l+'，请点下方对应按钮更新。';
           } else {
-            yv.textContent='App 未带版本号（请从 App 内「🔄 检查版本更新」按钮进入）';
+            yv.textContent='未检测到版本（请从「🔄 检查版本更新」按钮进入，会自动带上版本号）';
+            yv.style.color='#f3c9a0';
           }
         }
         var card=$('verCard'); if(card) card.scrollIntoView && card.scrollIntoView({block:'center'});
