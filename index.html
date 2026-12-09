@@ -136,16 +136,16 @@ a.inline{color:#7cf9ff}
   </div>
 
 <!-- APK_DL_BEGIN -->
-  <h2>↓ 最新版下载（v1.00 / 电话守卫 v1.00）</h2>
+  <h2>↓ 最新版下载（浏览器 v1.00 / 电话守卫 v2.74.0）</h2>
   <div class="card hero">
     <div class="btns">
       <a class="btn primary" href="./WanWeiJuBrowser-v1.00.apk" download="万维局浏览器-v1.00.apk">↓ 直接下载 万维局浏览器.apk v1.00</a>
-      <a class="btn" href="./PhoneGuard-v1.00.apk" download="电话守卫-v1.00.apk">↓ 直接下载 电话守卫.apk v1.00</a>
+      <a class="btn" href="./PhoneGuard-v2.74.0.apk" download="电话守卫-v2.74.0.apk">↓ 直接下载 电话守卫.apk v2.74.0</a>
       <a class="btn" href="./PhoneGuard-src.zip" download="电话守卫_源码.zip">↓ 电话守卫完整源码包（含官网地址）</a>
     </div>
     <p class="sub"><b>↓ 直接下载 万维局浏览器.apk v1.00</b> · APK 约 12.9 MB · SHA-256 <code>713565c7276b58c4021a0e608fc2a72592338379f0188f0dc7d2c5e19a3c061f</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/WanWeiJuBrowser-v1.00.apk</code></p>
-    <p class="sub"><b>↓ 直接下载 电话守卫.apk v1.00</b> · APK 约 11.1 MB · SHA-256 <code>7a2a52cfa9f170958d86e68a4885d4cd498762b1105bbda020d2ad8a3ba4ecc9</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/PhoneGuard-v1.00.apk</code></p>
-    <p class="sub"><b>↓ 电话守卫完整源码包（含官网地址）</b> · 3,464,170 B · SHA-256 <code>7811a19a7487608314f46b88738eb3e69008975a3d6370c320b629f61094c352</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/PhoneGuard-src.zip</code></p>
+    <p class="sub"><b>↓ 直接下载 电话守卫.apk v2.74.0</b> · APK 约 11.1 MB · SHA-256 <code>364a82322320aafa36986e851e9319f023c9f6e9bc8a1c09796ad5ea69a39214</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/PhoneGuard-v2.74.0.apk</code></p>
+    <p class="sub"><b>↓ 电话守卫完整源码包（含官网地址）</b> · 3,461,947 B · SHA-256 <code>e293123a152f1483f24ead483f9c602d6e45678117f46c8d6e9e4999c8b23149</code> · 直链 <code>https://123gly123.github.io/wwk-browser-website/PhoneGuard-src.zip</code></p>
   </div>
 <!-- APK_DL_END -->
 
@@ -463,11 +463,11 @@ a.inline{color:#7cf9ff}
         if(yv){
           if(v){
             var appName=app==='guard'?'电话守卫':'万维局浏览器';
-            yv.textContent=appName+' v'+v+(v==='1.00'?'（已是最新版）':'（低于当前版本）');
+            var latest=(app==='guard'?'2.74.0':'1.00'); yv.textContent=appName+' v'+v+(v===latest?'（已是最新版）':'（低于当前版本）');
             yv.style.color=(v==='1.00')?'#7ee2a8':'#f3c9a0';
             if(tip) tip.textContent = (v==='1.00')
-              ? '✅ 你已是最新版 v1.00，无需更新。'
-              : '你的版本 v'+v+' 低于当前 v1.00，请点下方「直接下载」更新。';
+              ? '✅ 你已是最新版 '+latest+'，无需更新。'
+              : '你的版本 v'+v+' 低于当前 '+latest+'，请点下方「直接下载」更新。';
           } else {
             yv.textContent='App 未带版本号（请从 App 内「🔄 检查版本更新」按钮进入）';
           }
