@@ -101,7 +101,7 @@ a.inline{color:#7cf9ff}
     <h3 style="margin-top:0">🔄 版本检查</h3>
     <div class="grid">
       <div class="item"><b>你的版本</b><span id="yourVer">点各 App 内「🔄 检查版本更新」后，这里会显示你的版本并与最新版对比</span></div>
-      <div class="item"><b>当前版本</b><span class="yes" id="curVer">浏览器 1.02 · 电话守卫 2.74.0 · 桌面版 1.5.0</span></div>
+      <div class="item"><b>当前版本</b><span class="yes" id="curVer">浏览器 1.03 · 电话守卫 2.74.0 · 桌面版 1.5.0</span></div>
     </div>
     <p class="sub" id="verTip">两个版本一致说明已是最新版；不一致请点下方对应版本下载更新。</p>
   </div>
@@ -144,12 +144,12 @@ a.inline{color:#7cf9ff}
     <p class="sub">双页/三页分屏；网页任意下载（含静默）弹大窗确认、可执行文件红色警告；Pro/Plus 分段下载、爬虫已优化。</p>
     <div class="btns">
       <a class="btn primary" href="./WanWeiJuBrowser-v1.03.apk">↓ 万维局浏览器 v1.03.apk</a>
-      <a class="btn" href="./WanWeiJuBrowser-v1.02-to-v1.03.wwjdelta">🧩 增量更新包（v1.01→v1.03，省 88% 流量）</a>
+      <a class="btn" href="./WanWeiJuBrowser-v1.02-to-v1.03.wwjdelta">🧩 增量更新包（v1.02→v1.03，省 89% 流量）</a>
       <a class="btn" href="./PhoneGuard-v2.74.0.apk">↓ 电话守卫 v2.74.0.apk</a>
       <a class="btn" href="./PhoneGuard-src.zip">↓ 电话守卫源码包</a>
     </div>
     <p class="sub">浏览器 13,208,491 B · SHA-256 <code>532043e8484e3fb20bf2f42cdbfbf65506775b5fe8ceb2ebd54cc7ec459ef31b</code></p>
-    <p class="sub">🧩 增量更新：保留 v1.03 旧包的用户，下载 5 KB 差分包 + 在多源极速下载页选「旧文件=本地 v1.03.apk、差分包=下载的 .wwjdelta」，引擎只下变化块（约 1.4 MB），复用 89%；无旧包则自动走全量，不受影响。差分包 sha256 见 Release。</p>
+    <p class="sub">🧩 自动增量更新：本机已下载过 <b>v1.02</b> 的用户，点上方 v1.03 下载时，App / 桌面端会<b>自动检查本地旧包 → 对比版本 → 校验差分包 oldsha256 → 只下变化块</b>（约 1.4 MB，复用 89%），无需手动选文件；本机无旧包或校验不过则自动走全量，不受影响。下方的差分包是给「多源极速下载页」手动指定的备用入口。</p>
     <p class="sub">电话守卫 11655322 B · SHA-256 <code>364a82322320aafa36986e851e9319f023c9f6e9bc8a1c09796ad5ea69a39214</code></p>
   </div>
 
@@ -477,7 +477,7 @@ a.inline{color:#7cf9ff}
         var v=q.get('v')||'', app=q.get('app')||'';
         var yv=$('yourVer'), tip=$('verTip'), cv=$('curVer');
         // 1.1.0 修复：三类 App 各自的当前版本；判断一律用 latest，不再硬编码 1.00
-        var META={guard:{n:'电话守卫',l:'2.74.0'},desktop:{n:'万维局浏览器桌面版',l:'1.1.0'},browser:{n:'万维局浏览器',l:'1.00'}};
+        var META={guard:{n:'电话守卫',l:'2.74.0'},desktop:{n:'万维局浏览器桌面版',l:'1.5.0'},browser:{n:'万维局浏览器',l:'1.03'}};
         var m=META[app]||META.browser;
         if(cv) cv.textContent='v'+m.l+'（'+m.n+'）';
         if(yv){
