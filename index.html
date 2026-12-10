@@ -100,8 +100,8 @@ a.inline{color:#7cf9ff}
   <div class="card" id="verCard" style="border-color:#4b7cff">
     <h3 style="margin-top:0">🔄 版本检查</h3>
     <div class="grid">
-      <div class="item"><b>你的版本</b><span id="yourVer">未检测到（从 App 内「检查版本更新」进入即可自动填入）</span></div>
-      <div class="item"><b>当前版本</b><span class="yes" id="curVer">按 App 类型显示（浏览器 1.00 / 电话守卫 2.74.0 / 桌面版 1.1.0）</span></div>
+      <div class="item"><b>你的版本</b><span id="yourVer">点各 App 内「🔄 检查版本更新」后，这里会显示你的版本并与最新版对比</span></div>
+      <div class="item"><b>当前版本</b><span class="yes" id="curVer">浏览器 1.00 · 电话守卫 2.74.0 · 桌面版 1.1.0</span></div>
     </div>
     <p class="sub" id="verTip">两个版本一致说明已是最新版；不一致请点下方对应版本下载更新。</p>
   </div>
@@ -118,7 +118,7 @@ a.inline{color:#7cf9ff}
 
   <div class="card hero">
     <h2 style="margin-top:0">↓ 立即下载</h2>
-    <p><strong>安装包已内嵌在本页，也提供独立直链</strong> · 10.5 MB · 不用网盘、不用登录。推荐点「↓ 直接下载 APK」（普通链接，所有浏览器通用）；想体验单文件内嵌就用「内嵌还原下载」。</p>
+    <p><strong>安装包已内嵌在本页，也提供独立直链</strong> · 12.6 MB · 不用网盘、不用登录。推荐点「↓ 直接下载 APK」（普通链接，所有浏览器通用）；想体验单文件内嵌就用「内嵌还原下载」。</p>
     <div class="btns">
       <a class="btn primary" href="./WanWeiJuBrowser-v1.00.apk" download="万维局浏览器.apk">↓ 直接下载 APK（QQ 浏览器 / 内置浏览器通用）</a>
       <button class="btn ghost" id="btnEmbed" type="button">↓ 内嵌还原下载（Chrome / 系统浏览器）</button>
@@ -205,8 +205,8 @@ a.inline{color:#7cf9ff}
   <div class="card">
     <dl class="kv">
       <dt>文件</dt><dd>万维局浏览器.apk</dd>
-      <dt>版本</dt><dd id="verLine">0.147（2026-12-08 01:17:32.567781，Asia/Shanghai）</dd>
-      <dt>大小</dt><dd><code id="apkSizeText">10992548 B</code> ≈ 10.5 MB</dd>
+      <dt>版本</dt><dd id="verLine">1.00（2026-12-09 00:13:23.332620，Asia/Shanghai）· 桌面版 1.1.0</dd>
+      <dt>大小</dt><dd><code id="apkSizeText">13208491 B</code> ≈ 12.6 MB</dd>
       <dt>包名</dt><dd><code>com.wanweiju.browser</code></dd>
       <dt>签名</dt><dd>V1 + V2 + V3 · 证书 SHA-256 <code>EB3B26E12050…</code> · 覆盖安装不换证书</dd>
       <dt>APK SHA-256</dt><dd><code id="shaText">11d0742e412677b9b453d574907614619e6eaf64423aacbf043d45ceb0dee2c0</code></dd>
@@ -216,19 +216,6 @@ a.inline{color:#7cf9ff}
   </div>
 
 
-  <h2>📦 轻装版说明（≤20 MB · 游戏 HTML 与 NovaIDE 全套保留 · 游戏配套 APK 不收）</h2>
-  <div class="card">
-    <p><b>这一份是官网的轻装打包</b>：界面、下载按钮、校验区、功能说明都在；历史版本日志已精简为最近 3 版（完整记录见 GitHub Releases），内嵌源码包换成「去冗余版」。</p>
-    <ul>
-      <li>点「↓ 立即下载 万维局浏览器.apk」→ 完整 <b>0.147</b> 安装包，<code>10992548 B</code>，与完整官网内嵌的同款，原证书直接覆盖安装。</li>
-      <li>点「↓ 下载源码包」→ 去冗余源码包，<b>462 条目</b>：328 个 Java 源码、92 个测试、AndroidManifest、res、构建脚本、README、更新日志全在。</li>
-      <li><b>内置游戏 HTML 全部保留</b>：<code>wanwei_tactical.html</code>、<code>apex_racer.html</code>、<code>cloud_office.html</code>，逐字节与完整源码包一致。</li>
-      <li><b>NovaIDE 全套保留</b>：<code>nova_ide.apk</code> / <code>NovaIDE-release.apk</code> / 两份 <code>.idsig</code> / <code>nova_src.zip</code>，5 条目逐字节与完整源码包一致；浏览器 APK 内置 assets 里本来也带这一套，菜单「📦 NovaIDE 完整包」可直接取出。</li>
-      <li><b>不收的只有游戏配套 APK</b>：<code>万维战术.apk</code> 按作者要求移出；它和上面 NovaIDE 那套不是一回事，没被一起删。</li>
-      <li>去掉的其余只是<b>派生/重复副本</b>：源码全量 TXT 与三卷、作者原始版、<code>all_source.html</code>、<code>nova_full.txt</code>、大词典、官网轻量版副本。</li>
-    </ul>
-    <p class="sub">两块数据仍整份内嵌、零网络、断网可用，<b>点一下就出文件</b>；页面历史日志里「源码包里含 XX」指的是完整源码包，不是本页这份去冗余包。0.147 的注释节点减负与官方文档零注入同样生效。</p>
-  </div>
 
   <h2>它能做什么</h2>
   <div class="grid">
@@ -430,7 +417,7 @@ a.inline{color:#7cf9ff}
   <h2>常见问题<h2>常见问题</h2>
   <div class="card">
     <h3>安装包真的在这个网页里？</h3>
-    <p>真的。整个 APK 以 base64 写在本页源码里，页面本身就是那个文件。点「立即下载」时在浏览器里还原成 10.5 MB 的安装包再触发下载，不需要同目录、不需要网盘。内嵌版页面较大（约 25 MB），第一次打开可能慢几秒；也可以直接用上面的独立 APK 直链。</p>
+    <p>真的。整个 APK 以 base64 写在本页源码里，页面本身就是那个文件。点「立即下载」时在浏览器里还原成 12.6 MB 的安装包再触发下载，不需要同目录、不需要网盘。内嵌版页面较大（约 25 MB），第一次打开可能慢几秒；也可以直接用上面的独立 APK 直链。</p>
     <h3>源码在哪？会不会又是一整页代码？</h3>
     <p>不会。这一页是官网，<strong>不铺源码明文</strong>。源码只以 ZIP 内嵌或同目录直链提供，点「下载全部源码」取走解压即可；另有单独的纯静态源码 HTML 可选。</p>
     <h3>字看不见 / 被颜色盖住？</h3>
@@ -455,7 +442,7 @@ a.inline{color:#7cf9ff}
 
   <footer>
     <p>部署提示：这一个 HTML 是完整官网，不加载外部资源；APK / 源码以同目录静态文件提供，任意静态托管都能用。</p>
-    <p>万维局浏览器 · v0.147 · 单文件内嵌版 · 本地运行，不收集任何数据</p>
+    <p>万维局浏览器 · v1.00（桌面版 v1.1.0）· 单文件内嵌版 · 本地运行，不收集任何数据</p>
   </footer>
 </div>
 
