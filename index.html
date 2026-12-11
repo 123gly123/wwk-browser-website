@@ -101,7 +101,7 @@ a.inline{color:#7cf9ff}
     <h3 style="margin-top:0">🔄 版本检查</h3>
     <div class="grid">
       <div class="item"><b>你的版本</b><span id="yourVer">点各 App 内「🔄 检查版本更新」后，这里会显示你的版本并与最新版对比</span></div>
-      <div class="item"><b>当前版本</b><span class="yes" id="curVer">浏览器 1.09 · 电话守卫 2.74.0 · 桌面版 1.6.5</span></div>
+      <div class="item"><b>当前版本</b><span class="yes" id="curVer">浏览器 1.10 · 电话守卫 2.74.0 · 桌面版 1.6.6</span></div>
     </div>
     <p class="sub" id="verTip">两个版本一致说明已是最新版；不一致请点下方对应版本下载更新。</p>
   </div>
@@ -109,7 +109,7 @@ a.inline{color:#7cf9ff}
   <div class="gate" id="envGate">
     <span id="envGateMsg"><b>下载说明：</b>QQ 浏览器、微信 / QQ 内置浏览等环境会拦掉「网页脚本发起的下载」。<b>请直接点下面这个按钮</b>——它是普通网页链接，交给浏览器自带的下载器，任何浏览器都能用；不用登录、不用网盘、不用复制地址。</span>
     <div class="btns" style="margin:8px 0 0">
-      <a class="btn primary small" href="./WanWeiJuBrowser-v1.09.apk" download="万维局浏览器.apk">↓ 直接下载 APK（通用 · 推荐）</a>
+      <a class="btn primary small" href="./WanWeiJuBrowser-v1.10.apk" download="万维局浏览器.apk">↓ 直接下载 APK（通用 · 推荐）</a>
       <button class="btn ghost small" id="btnCopyPage" type="button">复制本页地址</button>
       <button class="btn ghost small" id="btnCopyDirect" type="button">复制 APK 直链</button>
     </div>
@@ -120,7 +120,7 @@ a.inline{color:#7cf9ff}
     <h2 style="margin-top:0">↓ 立即下载</h2>
     <p><strong>安装包已内嵌在本页，也提供独立直链</strong> · 12.6 MB · 不用网盘、不用登录。推荐点「↓ 直接下载 APK」（普通链接，所有浏览器通用）；想体验单文件内嵌就用「内嵌还原下载」。</p>
     <div class="btns">
-      <a class="btn primary" href="./WanWeiJuBrowser-v1.09.apk" download="万维局浏览器.apk">↓ 直接下载 APK（QQ 浏览器 / 内置浏览器通用）</a>
+      <a class="btn primary" href="./WanWeiJuBrowser-v1.10.apk" download="万维局浏览器.apk">↓ 直接下载 APK（QQ 浏览器 / 内置浏览器通用）</a>
       <button class="btn ghost" id="btnEmbed" type="button">↓ 内嵌还原下载（Chrome / 系统浏览器）</button>
       <button class="btn ghost" id="btnSrc" type="button">↓ 下载源码包（去冗余 ZIP · 含游戏 HTML 与 NovaIDE）</button>
       <a class="btn ghost" href="https://github.com/123gly123/wwk-browser-app/releases/download/v0.147-20261208/万维局浏览器-v0.147.apk">备用：GitHub Release 直链</a>
@@ -140,26 +140,26 @@ a.inline{color:#7cf9ff}
   <p class="sub" style="color:#7ee2a8">🔁 双端同步规则：此后每个功能都在手机端与桌面端同时实现、同步版本与发布。</p>
 
   <div class="card hero">
-    <h3 style="margin-top:0">📱 手机端 v1.09（Android · 全盘媒体检索 + 离线保存 + 下载提速）</h3>
+    <h3 style="margin-top:0">📱 手机端 v1.10（Android · 修复下载超时/限流源单连接）</h3>
     <p class="sub">双页/三页分屏、拖动中间竖条调各屏宽度；网页任意下载（含静默）弹大窗确认、可执行文件红色警告；Pro/Plus 分段下载、爬虫已优化。</p>
     <div class="btns">
-      <a class="btn primary" href="./WanWeiJuBrowser-v1.09.apk">↓ 万维局浏览器 v1.09.apk</a>
-      <a class="btn" href="./WanWeiJuBrowser-v1.08-to-v1.09.wwjdelta">🧩 增量更新包（v1.08→v1.09，省 86% 流量）</a>
+      <a class="btn primary" href="./WanWeiJuBrowser-v1.10.apk">↓ 万维局浏览器 v1.10.apk</a>
+      <a class="btn" href="./WanWeiJuBrowser-v1.09-to-v1.10.wwjdelta">🧩 增量更新包（v1.09→v1.10，省 86% 流量）</a>
       <a class="btn" href="./PhoneGuard-v2.74.0.apk">↓ 电话守卫 v2.74.0.apk</a>
       <a class="btn" href="./PhoneGuard-src.zip">↓ 电话守卫源码包</a>
     </div>
-    <p class="sub">浏览器 13,208,491 B · SHA-256 <code>9fe2e01ffbc2afa6962242e9ac154aa00ae4591e1d4425d5b4aea3c1778b8a0a</code></p>
-    <p class="sub">🧩 自动增量更新：本机已下载过 <b>v1.08</b> 的用户，点上方 v1.09 下载时，App / 桌面端会<b>自动检查本地旧包 → 对比版本 → 校验差分包 oldsha256 → 只下变化块</b>（约 1.76 MB，复用 86%），无需手动选文件；本机无旧包或校验不过则自动走全量，不受影响。下方的差分包是给「多源极速下载页」手动指定的备用入口。</p>
+    <p class="sub">浏览器 13,208,491 B · SHA-256 <code>f3bbada48969850e8788bd1b8f00e8c220ae1cb18a2a1b72cbc48d05d267fb05</code></p>
+    <p class="sub">🧩 自动增量更新：本机已下载过 <b>v1.09</b> 的用户，点上方 v1.10 下载时，App / 桌面端会<b>自动检查本地旧包 → 对比版本 → 校验差分包 oldsha256 → 只下变化块</b>（约 1.76 MB，复用 86%），无需手动选文件；本机无旧包或校验不过则自动走全量，不受影响。下方的差分包是给「多源极速下载页」手动指定的备用入口。</p>
     <p class="sub">电话守卫 11655322 B · SHA-256 <code>364a82322320aafa36986e851e9319f023c9f6e9bc8a1c09796ad5ea69a39214</code></p>
   </div>
 
   <div class="card hero">
-    <h3 style="margin-top:0">🔒🪟 桌面版 v1.6.5（安全加固 + 全盘媒体检索 + 离线保存 + 302修复）</h3>
+    <h3 style="margin-top:0">🔒🪟 桌面版 v1.6.6（安全加固 + 全盘媒体检索 + 离线保存 + 302修复）</h3>
     <p class="sub">沙箱隔离；任何权限弹大窗默认拒绝；所有下载含静默弹窗确认；双/三页面分屏；🧰 工具箱对齐手机端工具。</p>
     <div class="btns">
-      <a class="btn primary" href="./WanWeiJuBrowser-Desktop-Linux-v1.6.5.deb">💻 Linux .deb</a>
-      <a class="btn" href="./WanWeiJuBrowser-Desktop-Setup-v1.6.5.exe">🪟 Windows 安装版</a>
-      <a class="btn" href="./WanWeiJuBrowser-Desktop-Portable-v1.6.5.exe">🪟 Windows 便携版</a>
+      <a class="btn primary" href="./WanWeiJuBrowser-Desktop-Linux-v1.6.6.deb">💻 Linux .deb</a>
+      <a class="btn" href="./WanWeiJuBrowser-Desktop-Setup-v1.6.6.exe">🪟 Windows 安装版</a>
+      <a class="btn" href="./WanWeiJuBrowser-Desktop-Portable-v1.6.6.exe">🪟 Windows 便携版</a>
     </div>
     <p class="sub">Linux：75,276,182 B · <code>sudo dpkg -i</code> · SHA-256 <code>c3467981d17ae0197a8c469ec04aa4ca01324b77eb7e16b3863a3e7088b4401c</code></p>
     <p class="sub">Windows 安装版：81,774,775 B · SHA-256 <code>f5176c9a857d12b52b618faaabc2c89c96e6e2ed6a368c0d7596eb6a359be6b4</code></p>
@@ -477,7 +477,7 @@ a.inline{color:#7cf9ff}
         var v=q.get('v')||'', app=q.get('app')||'';
         var yv=$('yourVer'), tip=$('verTip'), cv=$('curVer');
         // 1.1.0 修复：三类 App 各自的当前版本；判断一律用 latest，不再硬编码 1.00
-        var META={guard:{n:'电话守卫',l:'2.74.0'},desktop:{n:'万维局浏览器桌面版',l:'1.6.5'},browser:{n:'万维局浏览器',l:'1.09'}};
+        var META={guard:{n:'电话守卫',l:'2.74.0'},desktop:{n:'万维局浏览器桌面版',l:'1.6.6'},browser:{n:'万维局浏览器',l:'1.10'}};
         var m=META[app]||META.browser;
         if(cv) cv.textContent='v'+m.l+'（'+m.n+'）';
         if(yv){
@@ -498,7 +498,7 @@ a.inline{color:#7cf9ff}
     } catch(e){}
   })();
   /* 0.149：仓库里真实存在的独立 APK。页面用它做纯静态直链，零 JS 也能下。*/
-  var APK_FILE='WanWeiJuBrowser-v1.09.apk';
+  var APK_FILE='WanWeiJuBrowser-v1.10.apk';
   var ua=navigator.userAgent||'';
   /* 0.148 修复：过去把 miuibrowser / vivobrowser / huaweibrowser / oppobrowser
      这些「手机厂商自带系统浏览器」也列进受限名单，UA 一命中就弹「当前在 App
