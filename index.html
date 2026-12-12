@@ -101,7 +101,7 @@ a.inline{color:#7cf9ff}
     <h3 style="margin-top:0">🔄 版本检查</h3>
     <div class="grid">
       <div class="item"><b>你的版本</b><span id="yourVer">点各 App 内「🔄 检查版本更新」后，这里会显示你的版本并与最新版对比</span></div>
-      <div class="item"><b>当前版本</b><span class="yes" id="curVer">浏览器 1.11 · 电话守卫 2.74.0 · 桌面版 1.6.7</span></div>
+      <div class="item"><b>当前版本</b><span class="yes" id="curVer">浏览器 1.11 · 电话守卫 2.74.0 · 桌面版 1.6.8</span></div>
     </div>
     <p class="sub" id="verTip">两个版本一致说明已是最新版；不一致请点下方对应版本下载更新。</p>
   </div>
@@ -154,12 +154,12 @@ a.inline{color:#7cf9ff}
   </div>
 
   <div class="card hero">
-    <h3 style="margin-top:0">🔒🪟 桌面版 v1.6.7（安全加固 + 全盘媒体检索 + 离线保存 + 302修复）</h3>
+    <h3 style="margin-top:0">🔒🪟 桌面版 v1.6.8（安全加固 + 全盘媒体检索 + 离线保存 + 302修复）</h3>
     <p class="sub">沙箱隔离；任何权限弹大窗默认拒绝；所有下载含静默弹窗确认；双/三页面分屏；🧰 工具箱对齐手机端工具。</p>
     <div class="btns">
-      <a class="btn primary" href="./WanWeiJuBrowser-Desktop-Linux-v1.6.7.deb">💻 Linux .deb</a>
-      <a class="btn" href="./WanWeiJuBrowser-Desktop-Setup-v1.6.7.exe">🪟 Windows 安装版</a>
-      <a class="btn" href="./WanWeiJuBrowser-Desktop-Portable-v1.6.7.exe">🪟 Windows 便携版</a>
+      <a class="btn primary" href="./WanWeiJuBrowser-Desktop-Linux-v1.6.8.deb">💻 Linux .deb</a>
+      <a class="btn" href="./WanWeiJuBrowser-Desktop-Setup-v1.6.8.exe">🪟 Windows 安装版</a>
+      <a class="btn" href="./WanWeiJuBrowser-Desktop-Portable-v1.6.8.exe">🪟 Windows 便携版</a>
     </div>
     <p class="sub">Linux：75,276,182 B · <code>sudo dpkg -i</code> · SHA-256 <code>c3467981d17ae0197a8c469ec04aa4ca01324b77eb7e16b3863a3e7088b4401c</code></p>
     <p class="sub">Windows 安装版：81,774,775 B · SHA-256 <code>f5176c9a857d12b52b618faaabc2c89c96e6e2ed6a368c0d7596eb6a359be6b4</code></p>
@@ -477,7 +477,7 @@ a.inline{color:#7cf9ff}
         var v=q.get('v')||'', app=q.get('app')||'';
         var yv=$('yourVer'), tip=$('verTip'), cv=$('curVer');
         // 1.1.0 修复：三类 App 各自的当前版本；判断一律用 latest，不再硬编码 1.00
-        var META={guard:{n:'电话守卫',l:'2.74.0'},desktop:{n:'万维局浏览器桌面版',l:'1.6.7'},browser:{n:'万维局浏览器',l:'1.11'}};
+        var META={guard:{n:'电话守卫',l:'2.74.0'},desktop:{n:'万维局浏览器桌面版',l:'1.6.8'},browser:{n:'万维局浏览器',l:'1.11'}};
         var m=META[app]||META.browser;
         if(cv) cv.textContent='v'+m.l+'（'+m.n+'）';
         if(yv){
