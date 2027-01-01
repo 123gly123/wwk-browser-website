@@ -73,5 +73,5 @@ v0.152 / PhoneGuard v2.76.0  —  2027-01-01 14:20:00
   5. 评估口径改回「自动判定即结果」，不再要求用户逐条确认/标记。
   6. 新增 PRIVACY / PERMISSIONS / DATA_SOURCES 全文，明确联网边界。
   PhoneGuard-v2.76.0.apk 11,623,036 B
-  SHA-256 2cff9df0334dcc99a1f42e74f41651eaa5aee893e4899871b81ee84602f6c86e
+  SHA-256 87a00586a013f79867aa85de9cabc6cb6195e47771a6a34a495400963395ce8d
   云端号码库 db.json：81 个号码，版本 2027.01.01.2
